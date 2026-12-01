@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "date": "2026-12-01",
+   "label": "Tuesday 1 December",
+   "checked": 47,
+   "queued": 7,
+   "left_out": 40,
+   "reasons": [
+    "16 ordinary houses with only the alert keyword to go on",
+    "13 flats in larger buildings",
+    "5 new builds",
+    "5 street-name matches or farmhouse",
+    "1 barn conversion outside England"
+   ],
+   "health": "",
+   "notes": "Look closer: the visit queue was empty, so no Zoopla pages were opened this run. Alert emails since 27 November (37 threads, including Sunday's weekly summary) gave 115 listing ids, 76 not yet seen. formerly.: 7 queued as email-only cards, 40 ruled out. grandly.: the weekly summary carried the grandly: alerts (no instant grandly: emails); 29 checked, 8 queued as email-only cards (Grade I townhouse on Sydney Place, Bath; Stubbs Hall Farm; Wood Hall, Arkesden; and others), 21 ruled out. Pins are approximate district or village centres (the postcode service was not reachable). No price cuts for live listings."
+  },
+  {
    "date": "2026-11-27",
    "label": "Friday 27 November",
    "checked": 51,
@@ -155,27 +171,6 @@
    },
    "health": "",
    "notes": "Alert emails plus the Friday newest-listings sweep (45 phrases). The sweep found 38 new listings the alerts missed, mostly 23 to 29 October. About 185 pages opened on Zoopla at 8 to 12 seconds apart, no refusals; Chrome stalled once mid-run and the run resumed from where it stopped. Price changes recorded: 72741626 now £895,000, 70251228 £300,000, 73798610 £240,000, 73971206 £475,000. Possible Not formerly., but…: Lower Carden Hall, Tilston, https://www.zoopla.co.uk/for-sale/details/74632051/, Grade I listed 15th-century hall; Stoke Park, Stoke Bruerne, https://www.zoopla.co.uk/for-sale/details/74635624/, early Palladian house with pavilions attributed to Inigo Jones. Several queued items are semi-detached or terraced parts of the old building; each says so in its note."
-  },
-  {
-   "date": "2026-10-27",
-   "label": "Tuesday 27 October",
-   "checked": 180,
-   "queued": 31,
-   "left_out": 149,
-   "reasons": [
-    "70 flats or homes within larger conversions",
-    "41 ordinary or modern houses (keyword only in the area or description)",
-    "17 houses on streets named after old buildings",
-    "21 others: farmhouses and cottages, barn conversions, plots, and houses where the old building is sold separately"
-   ],
-   "availability": {
-    "checked": 65,
-    "gone": [],
-    "offer": [],
-    "expired": []
-   },
-   "health": "",
-   "notes": "Alert emails only (Tuesday run, no sweep). 181 pages opened on Zoopla at a gentle pace; two returned 403 once and loaded fine on a later retry. One price change: 71312908 now £625,000. Several queued items carry a doubt in their note (pub split into two homes, part buildings, school house vs school)."
   }
  ]
 }
