@@ -2494,5 +2494,57 @@
    51.322,
    0.645
   ]
+ },
+ {
+  "id": "67297120",
+  "p": "Guide price £3,650,000",
+  "b": "6",
+  "a": "Sydney Place, Bath BA2",
+  "t": "townhouse",
+  "nm": "",
+  "ll": [
+   51.384975,
+   -2.350621
+  ],
+  "h": "Six-bedroom townhouse on Sydney Place, Bath",
+  "l": "2026-11-29",
+  "w": "",
+  "n": "",
+  "g": "",
+  "s": "grandly"
+ },
+ {
+  "id": "74830309",
+  "p": "Guide price £2,250,000",
+  "b": "14",
+  "a": "Canterbury Road, Boughton-Under-Blean, Faversham, Kent ME13",
+  "t": "country",
+  "nm": "",
+  "ll": [
+   51.297,
+   0.959
+  ],
+  "h": "Fourteen-bedroom house at Boughton-under-Blean",
+  "l": "2026-11-29",
+  "w": "",
+  "n": "",
+  "g": "",
+  "s": "grandly"
+ },
+ {
+  "id": "74866209",
+  "p": "Guide price £130,000",
+  "b": "",
+  "a": "1 High Street, Tow Law, Bishop Auckland, County Durham DL13",
+  "t": "pub",
+  "ll": [
+   54.743,
+   -1.815
+  ],
+  "h": "Detached building at 1 High Street, Tow Law",
+  "l": "2026-11-27",
+  "w": "",
+  "n": "",
+  "g": ""
  }
 ]
