@@ -2546,5 +2546,117 @@
   "w": "",
   "n": "",
   "g": ""
+ },
+ {
+  "id": "74905338",
+  "p": "£2,100,000",
+  "b": "6",
+  "a": "The Hall & The Lodge, Mayfield Valley, Sheffield S10",
+  "t": "other",
+  "ll": [
+   53.361959,
+   -1.56146
+  ],
+  "h": "Six-bedroom house and lodge, The Hall, Mayfield Valley",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "74903941",
+  "p": "£1,000,000",
+  "b": "",
+  "a": "High Street, Worthing BN11",
+  "t": "other",
+  "ll": [
+   50.812304,
+   -0.367305
+  ],
+  "h": "Building on High Street, Worthing, for £1,000,000",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "74896077",
+  "p": "Offers over £800,000",
+  "b": "",
+  "a": "Abbots Salford, Evesham WR11",
+  "t": "other",
+  "ll": [
+   52.150542,
+   -1.90182
+  ],
+  "h": "Site listed as land at Abbots Salford",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "73447308",
+  "p": "Offers over £375,000",
+  "b": "7",
+  "a": "Alverton Street, Penzance TR18",
+  "t": "other",
+  "ll": [
+   50.118296,
+   -5.542124
+  ],
+  "h": "Seven-bedroom end terrace on Alverton Street, Penzance",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "74162713",
+  "p": "£185,000",
+  "b": "4",
+  "a": "Broad Street, Eye IP23",
+  "t": "postoffice",
+  "ll": [
+   52.32069,
+   1.146218
+  ],
+  "h": "Four-bedroom building on Broad Street, Eye",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "74229412",
+  "p": "£335,000",
+  "b": "3",
+  "a": "Coth Eglos, Canonstown TR27",
+  "t": "church",
+  "ll": [
+   50.164381,
+   -5.457283
+  ],
+  "h": "Three-bedroom end terrace at Coth Eglos, Canonstown",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": ""
+ },
+ {
+  "id": "74915407",
+  "p": "Guide price £1,750,000",
+  "b": "6",
+  "a": "Queen Street, Cowlinge, Newmarket CB8",
+  "t": "school",
+  "ll": [
+   52.161239,
+   0.503998
+  ],
+  "h": "Six-bedroom equestrian property in Cowlinge",
+  "l": "2026-12-03",
+  "w": "",
+  "n": "",
+  "g": ""
  }
 ]
