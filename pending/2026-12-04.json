@@ -1,0 +1,218 @@
+[
+ {
+  "id": "74905338",
+  "p": "£2,100,000",
+  "b": "6",
+  "a": "The Hall & The Lodge, Mayfield Valley, Sheffield S10",
+  "t": "other",
+  "ll": [
+   53.36,
+   -1.58
+  ],
+  "h": "Six-bedroom house and lodge, The Hall, Mayfield Valley",
+  "why": "EMAIL ONLY, page not read: matched the 'converted school' alert; the card names 'The Hall & The Lodge' and gives six bedrooms at £2.1m but no type. Doubt: may be a house that was always a house (and if so possibly one for grandly. instead). Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74903941",
+  "p": "£1,000,000",
+  "b": "",
+  "a": "High Street, Worthing BN11",
+  "t": "other",
+  "ll": [
+   50.813,
+   -0.369
+  ],
+  "h": "Building on High Street, Worthing, for £1,000,000",
+  "why": "EMAIL ONLY, page not read: matched the 'former church' alert; the card gives no bedrooms or property type, which points to a non-residential building. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74896077",
+  "p": "Offers over £800,000",
+  "b": "",
+  "a": "Abbots Salford, Evesham WR11",
+  "t": "other",
+  "ll": [
+   52.163,
+   -1.9
+  ],
+  "h": "Site listed as land at Abbots Salford",
+  "why": "EMAIL ONLY, page not read: matched the 'former public house' alert; Zoopla lists it as land at £800,000, which suggests a building with land rather than a house. Doubt: could be a development site. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "73447308",
+  "p": "Offers over £375,000",
+  "b": "7",
+  "a": "Alverton Street, Penzance TR18",
+  "t": "other",
+  "ll": [
+   50.118,
+   -5.54
+  ],
+  "h": "Seven-bedroom end terrace on Alverton Street, Penzance",
+  "why": "EMAIL ONLY, page not read: matched the 'former public house' alert; seven bedrooms in an end terrace at this price is unusual and fits a former pub or inn. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74162713",
+  "p": "£185,000",
+  "b": "4",
+  "a": "Broad Street, Eye IP23",
+  "t": "postoffice",
+  "ll": [
+   52.32,
+   1.147
+  ],
+  "h": "Four-bedroom building on Broad Street, Eye",
+  "why": "EMAIL ONLY, page not read: in a price-reduced email for the 'former post office' alert (cut by £15,000); the card gives no property type and the price is low for four bedrooms in Eye. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74229412",
+  "p": "£335,000",
+  "b": "3",
+  "a": "Coth Eglos, Canonstown TR27",
+  "t": "church",
+  "ll": [
+   50.165,
+   -5.465
+  ],
+  "h": "Three-bedroom end terrace at Coth Eglos, Canonstown",
+  "why": "EMAIL ONLY, page not read: matched the 'former chapel' alert; the address name Coth Eglos is Cornish for 'old church', which supports the match. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-01",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74915407",
+  "p": "Guide price £1,750,000",
+  "b": "6",
+  "a": "Queen Street, Cowlinge, Newmarket CB8",
+  "t": "school",
+  "ll": [
+   52.14,
+   0.5
+  ],
+  "h": "Six-bedroom equestrian property in Cowlinge",
+  "why": "EMAIL ONLY, page not read: matched the 'former school' alert; listed as an equestrian property with six bedrooms. Doubt: little on the card beyond the keyword. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-03",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74903011",
+  "p": "Guide price £2,350,000",
+  "b": "6",
+  "a": "Wantage Road, Donnington, Newbury RG14",
+  "t": "mill",
+  "ll": [
+   51.418,
+   -1.33
+  ],
+  "h": "Six-bedroom detached house at Donnington, Newbury",
+  "why": "EMAIL ONLY, page not read: matched the 'watermill' alert; a six-bedroom house at £2.35m by Savills. Doubt: could be a mill house that was always a house. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74905325",
+  "p": "Guide price £3,940,000",
+  "b": "9",
+  "a": "Nash Street, Golden Cross, Hailsham BN27",
+  "t": "oast",
+  "ll": [
+   50.892,
+   0.176
+  ],
+  "h": "Nine-bedroom property on Nash Street, Golden Cross",
+  "why": "EMAIL ONLY, page not read: matched the 'oast house' alert; the same agent listed three lots on Nash Street the same day (74905325 at £3.94m, 74905320 at £1.995m, both nine bedrooms, and 74905340 at £995,000 with four), which looks like one estate sold whole or in lots. Look closer at one to sort them. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74905320",
+  "p": "Guide price £1,995,000",
+  "b": "9",
+  "a": "Nash Street, Golden Cross, Hailsham BN27",
+  "t": "oast",
+  "ll": [
+   50.892,
+   0.176
+  ],
+  "h": "Nine-bedroom property on Nash Street, Golden Cross",
+  "why": "EMAIL ONLY, page not read: matched the 'oast house' alert; one of three lots on Nash Street from the same agent (see 74905325 and 74905340). Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74905340",
+  "p": "Guide price £995,000",
+  "b": "4",
+  "a": "Nash Street, Golden Cross, Hailsham BN27",
+  "t": "oast",
+  "ll": [
+   50.892,
+   0.176
+  ],
+  "h": "Four-bedroom detached house on Nash Street, Golden Cross",
+  "why": "EMAIL ONLY, page not read: matched the 'oast house' alert; one of three lots on Nash Street from the same agent (see 74905325 and 74905320), possibly the oast itself. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ },
+ {
+  "id": "74367904",
+  "p": "£40,000",
+  "b": "2",
+  "a": "Gillard Road, Brixham TQ5",
+  "t": "other",
+  "ll": [
+   50.39,
+   -3.515
+  ],
+  "h": "Two-bedroom detached building in Brixham for £40,000",
+  "why": "EMAIL ONLY, page not read: in a price-reduced email for the 'pumping station' alert (cut by £5,000); £40,000 for a two-bedroom detached is far below the local norm, so it may be an unusual building, a project or a park home. Card gives no other detail. Pin is the approximate district or village centre from our own lookup (the postcode service was not reachable this run), not the building",
+  "l": "2026-12-02",
+  "w": "",
+  "n": "",
+  "g": "",
+  "card": 1
+ }
+]
